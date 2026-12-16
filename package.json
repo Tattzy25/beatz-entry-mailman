@@ -15,5 +15,9 @@
     "typescript": "^5.5.2",
     "vitest": "~4.1.0",
     "wrangler": "^4.175.0"
+  },
+  "dependencies": {
+    "@upstash/blob": "^0.0.14",
+    "cloudflare": "^7.5.0"
   }
 }
